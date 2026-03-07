@@ -102,7 +102,7 @@ Copy the repository URL
 
 5️⃣ Connect Local Project to GitHub
 
-git remote add origin https://github.com/yogitha475-coder/student-Management-System.git
+git remote add origin https://github.com/yogitha475-coder/student-Management-System-.git
 
 6️⃣ Push to GitHub
 
